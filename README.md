@@ -2,6 +2,7 @@
 > A machine learning-powered web application for geotechnical slope stability assessment using Random Forest models and an interactive Streamlit dashboard.
 
 An AI-powered web application developed using **Python**, **Machine Learning**, and **Streamlit** to predict the **Factor of Safety (FoS)** and determine the stability of slopes based on geotechnical parameters.
+https://ai-based-slope-stability-analysis-f3tn96md5y93sdk8etee2l.streamlit.app/
 
 The application assists engineers by providing stability predictions, confidence scores, engineering recommendations, interactive visualizations, and downloadable PDF reports.
 
